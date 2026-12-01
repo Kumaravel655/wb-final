@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="GST: GSTR-1, GSTR-3B, GSTR-2B உடன் ITC பொருத்தம், GSTR-9 ஆண்டு ரிட்டர்ன், நோட்டீஸ் மற்றும் மேல்முறையீடு">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04275B"/><stop offset="1" stop-color="#0E6BA8"/></linearGradient>
+<radialGradient id="glow" cx=".85" cy=".1" r=".7"><stop offset="0" stop-color="#7FD3FF" stop-opacity=".45"/><stop offset="1" stop-color="#7FD3FF" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" fill-opacity=".09"/></pattern>
+<style>.rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}.r2{animation-delay:.15s}.r3{animation-delay:.3s}@keyframes rise{from{opacity:0;translate:0 24px}}@media (prefers-reduced-motion:reduce){.rise{animation:none}}</style>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#dots)"/><rect width="1200" height="800" fill="url(#glow)"/>
+<g transform="translate(1010 560)" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M-110 150L110 -150"/><circle cx="-90" cy="-110" r="45"/><circle cx="90" cy="110" r="45"/></g>
+<g transform="translate(96 150) rotate(-6)"><rect width="440" height="520" rx="24" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".3"/></g>
+<g class="rise" transform="translate(120 130)">
+<rect width="440" height="520" rx="24" fill="#F5F8FF"/>
+<rect x="36" y="40" width="120" height="14" rx="7" fill="#0E6BA8"/><rect x="166" y="40" width="44" height="14" rx="7" fill="#7FD3FF"/>
+<text x="36" y="120" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="54" font-weight="800" fill="#04275B">GST</text>
+<text x="36" y="160" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="17" font-weight="600" fill="#44536B">ரிட்டர்ன் · நோட்டீஸ்</text>
+<rect x="36" y="196" width="360" height="9" rx="4" fill="#C8D9F3"/><rect x="36" y="220" width="290" height="9" rx="4" fill="#C8D9F3"/><rect x="36" y="244" width="220" height="9" rx="4" fill="#C8D9F3"/>
+<rect x="36" y="280" width="368" height="130" rx="14" fill="#EEF3FB"/>
+<path d="M60 380 L120 350 L170 362 L230 320 L290 330 L380 296" fill="none" stroke="#0E6BA8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="60" cy="380" r="6" fill="#fff" stroke="#0E6BA8" stroke-width="3"/><circle cx="120" cy="350" r="6" fill="#fff" stroke="#0E6BA8" stroke-width="3"/><circle cx="170" cy="362" r="6" fill="#fff" stroke="#0E6BA8" stroke-width="3"/><circle cx="230" cy="320" r="6" fill="#fff" stroke="#0E6BA8" stroke-width="3"/><circle cx="290" cy="330" r="6" fill="#fff" stroke="#0E6BA8" stroke-width="3"/><circle cx="380" cy="296" r="6" fill="#fff" stroke="#0E6BA8" stroke-width="3"/>
+<circle cx="350" cy="462" r="34" fill="#12B76A"/><path d="M334 462l11 11 21-23" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="36" y="446" width="170" height="10" rx="5" fill="#C8D9F3"/><rect x="36" y="468" width="120" height="10" rx="5" fill="#C8D9F3"/>
+</g>
+<g class="rise r2" transform="translate(630 120)">
+<rect width="490" height="420" rx="24" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".28"/>
+<text x="34" y="58" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0" fill="#7FD3FF">எப்படி நடக்கிறது</text>
+<path d="M60 128V344" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="5 6"/>
+<g transform="translate(34 92)"><g transform="translate(0 0)"><circle cx="26" cy="26" r="20" fill="#FFFFFF" fill-opacity="0.14" stroke="#fff" stroke-opacity=".5"/><text x="26" y="33" text-anchor="middle" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="18" font-weight="800" fill="#fff">1</text><text x="66" y="33" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="21" font-weight="600" fill="#fff">GSTR-1, GSTR-3B</text></g><g transform="translate(0 78)"><circle cx="26" cy="26" r="20" fill="#FFFFFF" fill-opacity="0.14" stroke="#fff" stroke-opacity=".5"/><text x="26" y="33" text-anchor="middle" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="18" font-weight="800" fill="#fff">2</text><text x="66" y="33" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="18" font-weight="600" fill="#fff">GSTR-2B உடன் ITC பொருத்தம்</text></g><g transform="translate(0 156)"><circle cx="26" cy="26" r="20" fill="#FFFFFF" fill-opacity="0.14" stroke="#fff" stroke-opacity=".5"/><text x="26" y="33" text-anchor="middle" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="18" font-weight="800" fill="#fff">3</text><text x="66" y="33" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="18" font-weight="600" fill="#fff">GSTR-9 ஆண்டு ரிட்டர்ன்</text></g><g transform="translate(0 234)"><circle cx="26" cy="26" r="20" fill="#7FD3FF" fill-opacity="1" stroke="#fff" stroke-opacity=".5"/><text x="26" y="33" text-anchor="middle" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="18" font-weight="800" fill="#04275B">4</text><text x="66" y="33" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="18" font-weight="600" fill="#fff">நோட்டீஸ் மற்றும் மேல்முறையீடு</text></g></g>
+</g>
+<g class="rise r3" transform="translate(630 580)">
+<rect width="555" height="66" rx="33" fill="#fff"/>
+<circle cx="34" cy="33" r="13" fill="#7FD3FF" stroke="#04275B" stroke-opacity=".2"/>
+<text x="60" y="41" font-family="Jost, 'Noto Sans Tamil', 'Nirmala UI', Latha, 'Century Gothic', Arial, sans-serif" font-size="18" font-weight="700" fill="#04275B">ஒவ்வொரு மாதமும் ITC சரிபார்ப்பு</text>
+</g>
+</svg>

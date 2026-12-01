@@ -1,0 +1,350 @@
+{
+"/assets/brand/emblem-192.png": [
+270,
+192
+],
+"/assets/brand/emblem-192.webp": [
+270,
+192
+],
+"/assets/brand/emblem-96.png": [
+135,
+96
+],
+"/assets/brand/emblem-96.webp": [
+135,
+96
+],
+"/assets/brand/wealthbridge-logo-original.png": [
+1205,
+777
+],
+"/assets/brand/wealthbridge-logo.png": [
+620,
+400
+],
+"/assets/img/illus/accounting-bookkeeping-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/accounting-bookkeeping-640.webp": [
+640,
+429
+],
+"/assets/img/illus/business-registration-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/business-registration-640.webp": [
+640,
+429
+],
+"/assets/img/illus/companies-act-roc-compliance-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/companies-act-roc-compliance-640.webp": [
+640,
+429
+],
+"/assets/img/illus/government-subsidies-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/government-subsidies-640.webp": [
+640,
+429
+],
+"/assets/img/illus/gst-notices-appeals-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/gst-notices-appeals-640.webp": [
+640,
+429
+],
+"/assets/img/illus/gst-return-filing-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/gst-return-filing-640.webp": [
+640,
+429
+],
+"/assets/img/illus/home-consult-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/home-consult-640.webp": [
+640,
+429
+],
+"/assets/img/illus/home-why-review-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/home-why-review-640.webp": [
+640,
+429
+],
+"/assets/img/illus/income-tax-notices-appeals-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/income-tax-notices-appeals-640.webp": [
+640,
+429
+],
+"/assets/img/illus/income-tax-return-filing-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/income-tax-return-filing-640.webp": [
+640,
+429
+],
+"/assets/img/illus/msme-support-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/msme-support-640.webp": [
+640,
+429
+],
+"/assets/img/illus/notices-and-appeals-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/notices-and-appeals-640.webp": [
+640,
+429
+],
+"/assets/img/illus/pf-esi-compliance-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/pf-esi-compliance-640.webp": [
+640,
+429
+],
+"/assets/img/illus/project-report-dpr-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/project-report-dpr-640.webp": [
+640,
+429
+],
+"/assets/img/illus/tds-tcs-compliance-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/tds-tcs-compliance-640.webp": [
+640,
+429
+],
+"/assets/img/illus/trusts-societies-cooperatives-1100.webp": [
+1100,
+738
+],
+"/assets/img/illus/trusts-societies-cooperatives-640.webp": [
+640,
+429
+],
+"/assets/img/photo/about-desk-480.webp": [
+480,
+600
+],
+"/assets/img/photo/about-desk-860.webp": [
+860,
+1075
+],
+"/assets/img/photo/about-review-480.webp": [
+480,
+360
+],
+"/assets/img/photo/about-review-800.webp": [
+800,
+600
+],
+"/assets/img/photo/hero-advisor-1200.webp": [
+1200,
+1500
+],
+"/assets/img/photo/hero-advisor-480.webp": [
+480,
+600
+],
+"/assets/img/photo/hero-advisor-860.webp": [
+860,
+1075
+],
+"/assets/img/photo/hero-chennai-wide-1600.webp": [
+1600,
+900
+],
+"/assets/img/photo/hero-chennai-wide-480.webp": [
+480,
+270
+],
+"/assets/img/photo/hero-chennai-wide-900.webp": [
+900,
+506
+],
+"/assets/img/photo/ind-companies-480.webp": [
+480,
+320
+],
+"/assets/img/photo/ind-companies-800.webp": [
+800,
+533
+],
+"/assets/img/photo/ind-individuals-480.webp": [
+480,
+320
+],
+"/assets/img/photo/ind-individuals-800.webp": [
+800,
+533
+],
+"/assets/img/photo/ind-professionals-480.webp": [
+480,
+320
+],
+"/assets/img/photo/ind-professionals-800.webp": [
+800,
+533
+],
+"/assets/img/photo/ind-startups-480.webp": [
+480,
+320
+],
+"/assets/img/photo/ind-startups-800.webp": [
+800,
+533
+],
+"/assets/img/photo/ind-traders-480.webp": [
+480,
+320
+],
+"/assets/img/photo/ind-traders-800.webp": [
+800,
+533
+],
+"/assets/img/photo/msme-card-480.webp": [
+480,
+300
+],
+"/assets/img/photo/msme-card-860.webp": [
+860,
+538
+],
+"/assets/img/photo/msme-wide-1600.webp": [
+1600,
+900
+],
+"/assets/img/photo/msme-wide-480.webp": [
+480,
+270
+],
+"/assets/img/photo/msme-wide-900.webp": [
+900,
+506
+],
+"/assets/img/photo/notices-card-480.webp": [
+480,
+300
+],
+"/assets/img/photo/notices-card-860.webp": [
+860,
+538
+],
+"/assets/img/photo/notices-wide-1600.webp": [
+1600,
+900
+],
+"/assets/img/photo/notices-wide-480.webp": [
+480,
+270
+],
+"/assets/img/photo/notices-wide-900.webp": [
+900,
+506
+],
+"/assets/img/photo/office-chennai-card-480.webp": [
+480,
+600
+],
+"/assets/img/photo/office-chennai-card-800.webp": [
+800,
+1000
+],
+"/assets/img/photo/office-vellore-card-480.webp": [
+480,
+600
+],
+"/assets/img/photo/office-vellore-card-800.webp": [
+800,
+1000
+],
+"/assets/img/photo/returns-card-480.webp": [
+480,
+300
+],
+"/assets/img/photo/returns-card-860.webp": [
+860,
+538
+],
+"/assets/img/photo/returns-wide-1600.webp": [
+1600,
+900
+],
+"/assets/img/photo/returns-wide-480.webp": [
+480,
+270
+],
+"/assets/img/photo/returns-wide-900.webp": [
+900,
+506
+],
+"/assets/img/photo/review-desk-card-480.webp": [
+480,
+600
+],
+"/assets/img/photo/review-desk-card-860.webp": [
+860,
+1075
+],
+"/assets/img/photo/subsidies-card-480.webp": [
+480,
+300
+],
+"/assets/img/photo/subsidies-card-860.webp": [
+860,
+538
+],
+"/assets/img/photo/subsidies-wide-1600.webp": [
+1600,
+900
+],
+"/assets/img/photo/subsidies-wide-480.webp": [
+480,
+270
+],
+"/assets/img/photo/subsidies-wide-900.webp": [
+900,
+506
+],
+"/assets/img/photo/vellore-temple-wide-1600.webp": [
+1600,
+900
+],
+"/assets/img/photo/vellore-temple-wide-480.webp": [
+480,
+270
+],
+"/assets/img/photo/vellore-temple-wide-900.webp": [
+900,
+506
+]
+}

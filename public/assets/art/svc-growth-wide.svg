@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 440" role="img" aria-label="Finance and growth: a sapling grows from a stack of coins beside rising bars and a growth line">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#04275B"/><stop offset="1" stop-color="#0A6C9E"/></linearGradient>
+<radialGradient id="glow" cx=".82" cy=".1" r=".55"><stop offset="0" stop-color="#7EE0B5" stop-opacity=".4"/><stop offset="1" stop-color="#7EE0B5" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" fill-opacity=".09"/></pattern>
+</defs>
+<rect width="1600" height="440" fill="url(#bg)"/><rect width="1600" height="440" fill="url(#dots)"/><rect width="1600" height="440" fill="url(#glow)"/>
+<rect x="960" y="340" width="62" height="60" rx="8" fill="#FFFFFF" fill-opacity="0.12"/><rect x="1050" y="290" width="62" height="110" rx="8" fill="#FFFFFF" fill-opacity="0.18"/><rect x="1140" y="240" width="62" height="160" rx="8" fill="#FFFFFF" fill-opacity="0.24"/><rect x="1230" y="190" width="62" height="210" rx="8" fill="#FFFFFF" fill-opacity="0.3"/><rect x="1320" y="140" width="62" height="260" rx="8" fill="#FFFFFF" fill-opacity="0.36"/><rect x="1410" y="90" width="62" height="310" rx="8" fill="#FFFFFF" fill-opacity="0.42"/>
+<path d="M900 330 C 1040 320 1140 230 1240 190 S 1440 90 1540 50" fill="none" stroke="#F2C46D" stroke-width="7" stroke-linecap="round"/>
+<g transform="translate(720 400) scale(.8)">
+<ellipse cx="0" cy="0" rx="90" ry="22" fill="#F2C46D"/><ellipse cx="0" cy="-5" rx="90" ry="22" fill="#FFE3A3"/><ellipse cx="0" cy="-22" rx="90" ry="22" fill="#F2C46D"/><ellipse cx="0" cy="-27" rx="90" ry="22" fill="#FFE3A3"/><ellipse cx="0" cy="-44" rx="90" ry="22" fill="#F2C46D"/><ellipse cx="0" cy="-49" rx="90" ry="22" fill="#FFE3A3"/><ellipse cx="0" cy="-66" rx="90" ry="22" fill="#F2C46D"/><ellipse cx="0" cy="-71" rx="90" ry="22" fill="#FFE3A3"/><ellipse cx="0" cy="-88" rx="90" ry="22" fill="#F2C46D"/><ellipse cx="0" cy="-93" rx="90" ry="22" fill="#FFE3A3"/>
+<path d="M0 -110 C 0 -170 6 -220 0 -300" fill="none" stroke="#7EE0B5" stroke-width="8" stroke-linecap="round"/>
+<path d="M0 -190 C -70 -200 -110 -250 -100 -300 C -40 -300 0 -250 0 -190Z" fill="#7EE0B5"/><path d="M2 -240 C 60 -250 100 -300 96 -350 C 40 -350 2 -300 2 -240Z" fill="#43C59A"/>
+</g>
+</svg>
