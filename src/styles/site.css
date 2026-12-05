@@ -3740,48 +3740,6 @@ table {
   }
 }
 
-@view-transition {
-  navigation: auto;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  ::view-transition-old(root) {
-    animation: wb-page-out .36s var(--ease-in-out-quart) both;
-  }
-
-  ::view-transition-new(root) {
-    animation: wb-page-in .7s var(--ease-out-expo) both;
-  }
-
-  .site-head {
-    view-transition-name: site-head;
-  }
-
-  .wa-float {
-    view-transition-name: wa-float;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  @view-transition {
-    navigation: none;
-  }
-}
-
-@keyframes wb-page-out {
-  to {
-    opacity: 0;
-    transform: translateY(-20px) scale(.985);
-  }
-}
-
-@keyframes wb-page-in {
-  from {
-    opacity: 0;
-    transform: translateY(36px);
-  }
-}
-
 @keyframes wb-rise {
   from {
     opacity: 0;
