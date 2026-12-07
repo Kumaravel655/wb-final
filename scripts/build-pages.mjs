@@ -32,7 +32,8 @@ for (const f of all) {
   const rel = relative(ROOT, f).split(sep).join('/');
   const path = rel === 'index.html' ? '/' : rel === '404.html' ? '/404.html' : '/' + rel.replace(/index\.html$/, '');
   if (GEN.has(path)) continue;
-  let s = readFileSync(f, 'utf8'); const o = s;
+  const o = readFileSync(f, 'utf8');
+  let s = o.replace(/\r+\n/g, '\n'); // Git on Windows checks out CRLF; the patterns below expect LF
   s = patchSchema(s);
   if (path === '/') s = patchHome(s);
   if (path === '/contact/') {
@@ -45,7 +46,7 @@ for (const f of all) {
   if (path === '/privacy-policy/') s = patchPrivacy(s);
   if (path === '/tools/') s = patchTools(s);
   s = patchMeta(s, path);
-  s = s.replace(/<div class="topbar">[\s\S]*?<\/div><\/div>\n/, '');
+  s = s.replace(/<div class="topbar">[\s\S]*?<\/div><\/div>\n/g, '');
   s = s.replace(/<header class="site-head">[\s\S]*?<\/header>/, () => header(path));
   s = s.replace(/<footer class="site-foot">[\s\S]*?<\/footer>/, () => footer());
   // Hand-written pages share the generated enquiry section, keeping their own heading and preselected service.

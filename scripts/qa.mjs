@@ -23,6 +23,7 @@ for (const [u, s] of pages) {
   if (!title) err(u, 'missing <title>'); else if (t.length > 65) warn(u, `title ${t.length} chars: ${t}`);
   if (!noindex) { if (titles.has(t)) err(u, `duplicate title with ${titles.get(t)}`); titles.set(t, u); }
   if (!desc) err(u, 'missing meta description'); else if (desc.length > 170 || desc.length < 70) warn(u, `description ${desc.length} chars`);
+  const bars = (s.match(/<div class="topbar">/g) || []).length; if (bars !== 1) err(u, `${bars} top bars`);
   const h1 = (s.match(/<h1[\s>]/g) || []).length; if (h1 !== 1) err(u, `${h1} <h1> elements`);
   const canon = (s.match(/<link rel="canonical" href="([^"]+)"/) || [])[1];
   if (!noindex && u !== '/404.html' && canon !== `https://thewealthbridge.in${u}`) err(u, `canonical ${canon}`);

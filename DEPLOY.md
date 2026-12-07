@@ -24,6 +24,11 @@ The fix is to serve the **finished build**: plain HTML files with the stylesheet
 5. Check: open https://thewealthbridge.in/about/ and view the source. It must **not** contain `@vite/client`,
    and it should link `/assets/build/...css`.
 
+## Every page shows the home page (5 Dec 2026)
+Do **not** serve `dist/` with `serve -s` (single-page mode): it answers every folder URL (`/about/`, `/contact/`, …)
+with the root `index.html`, so the address changes but the home page banner stays. Use `node server.cjs` below
+(or nginx serving the files directly). Check: `curl -s https://thewealthbridge.in/about/ | grep '<title>'` must say "About".
+
 ## Alternative: Node only
 `npm ci && npm run build && PORT=3000 node server.cjs`, kept alive with pm2, with nginx proxying to port 3000.
 This serves the same build, with the redirects built in. The enquiry form still needs PHP or another handler.
